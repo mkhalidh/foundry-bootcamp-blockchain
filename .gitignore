@@ -1,0 +1,16 @@
+# Foundry output
+cache/
+out/
+broadcast/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
